@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A friendly interactive 101 book that helps kids ages 8-14 learn Codex and Claude Code safely."
+    >
+    <meta name="theme-color" content="#0f766e">
+    <title>Codex & Claude Code for Kids 101</title>
+    <link rel="preload" as="image" href="assets/hero-kids-ai-builders.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#chapters">Skip to chapters</a>
+
+    <header class="site-header" aria-label="Book navigation">
+      <a class="brand" href="#top" aria-label="Codex and Claude Code for Kids home">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span>Kids 101</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#chapters">Chapters</a>
+        <a href="#setup">Setup</a>
+        <a href="#prompt-lab">Prompt Lab</a>
+        <a href="#projects">Projects</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/hero-kids-ai-builders.png"
+          alt="Kids collaborating around a laptop with friendly abstract AI helpers in a bright learning studio."
+        >
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Ages 8-14</p>
+          <h1 id="hero-title">Codex & Claude Code for Kids 101</h1>
+          <p class="subtitle">
+            The beginner's guide to building apps, games, websites, and AI projects with calm, safe, grown-up-approved steps.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#chapters">Start reading</a>
+            <a class="button secondary" href="#setup">Set up safely</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="progress-band" aria-label="Reading progress">
+        <div class="progress-wrap">
+          <div>
+            <p class="section-kicker">Builder Passport</p>
+            <h2>Your first step into the future</h2>
+          </div>
+          <div class="progress-meter" aria-live="polite">
+            <span id="progressCount">0 of 6 missions done</span>
+            <div class="meter-track" aria-hidden="true"><span id="progressBar"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="chapters" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">The Book</p>
+          <h2>Read one chapter, build one tiny thing</h2>
+          <p>
+            This 101 guide is written like a practical adventure: learn the idea, try a safe prompt, then improve your project.
+          </p>
+        </div>
+        <div class="reader-layout">
+          <aside class="chapter-list" aria-label="Chapter list">
+            <div id="chapterButtons"></div>
+          </aside>
+          <article class="chapter-reader" aria-live="polite">
+            <p id="chapterNumber" class="section-kicker"></p>
+            <h3 id="chapterTitle"></h3>
+            <div id="chapterBody" class="chapter-body"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="captain-rules" class="section split-section">
+        <div>
+          <p class="section-kicker">Safety First</p>
+          <h2>You are always the captain</h2>
+          <p>
+            Codex and Claude Code can read files, suggest changes, and run commands. That is powerful. The best builders slow down,
+            review what the tool wants to do, and ask an adult before installing software, signing in, using payment accounts, or approving commands.
+          </p>
+          <p>
+            AI can help you move faster, but your judgment is the steering wheel. Keep personal information private, use test projects first,
+            and make backups before changing important work.
+          </p>
+        </div>
+        <div class="rule-grid" aria-label="Captain rules">
+          <div class="rule-item">
+            <span aria-hidden="true">1</span>
+            <strong>Start small</strong>
+            <p>Ask for one page, one button, or one game mechanic before asking for a whole app.</p>
+          </div>
+          <div class="rule-item">
+            <span aria-hidden="true">2</span>
+            <strong>Review first</strong>
+            <p>Read the plan and the changed files before you approve edits or commands.</p>
+          </div>
+          <div class="rule-item">
+            <span aria-hidden="true">3</span>
+            <strong>Keep secrets secret</strong>
+            <p>Never paste passwords, API keys, home addresses, school names, or private family details.</p>
+          </div>
+          <div class="rule-item">
+            <span aria-hidden="true">4</span>
+            <strong>Test like a builder</strong>
+            <p>Open the project, click around, and ask the AI to fix what you can clearly describe.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="setup" class="section setup-section">
+        <div class="section-heading">
+          <p class="section-kicker">Setup Missions</p>
+          <h2>Get Codex and Claude Code ready</h2>
+          <p>
+            These steps are for a parent, teacher, or older helper to do with the learner. Use the official docs for the newest details.
+          </p>
+        </div>
+        <div class="tool-tabs" role="tablist" aria-label="Setup tools">
+          <button class="tab-button active" type="button" role="tab" aria-selected="true" data-tool="codex">Codex</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-tool="claude">Claude Code</button>
+        </div>
+        <div id="setupPanel" class="setup-panel"></div>
+      </section>
+
+      <section id="missions" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">Missions</p>
+          <h2>Mark each safe step as you finish it</h2>
+        </div>
+        <div id="missionGrid" class="mission-grid"></div>
+      </section>
+
+      <section id="prompt-lab" class="section prompt-section">
+        <div class="section-heading">
+          <p class="section-kicker">Prompt Lab</p>
+          <h2>Build better instructions</h2>
+          <p>
+            A strong prompt has a goal, context, constraints, and a clear finish line. Fill the boxes, then use the generated prompt with Codex or Claude Code.
+          </p>
+        </div>
+        <div class="prompt-lab">
+          <form id="promptForm" class="prompt-form">
+            <label>
+              Goal
+              <input name="goal" autocomplete="off" value="Build a one-page website for my lemonade stand">
+            </label>
+            <label>
+              Context
+              <input name="context" autocomplete="off" value="I want it to feel cheerful and easy for families to read">
+            </label>
+            <label>
+              Constraints
+              <input name="constraints" autocomplete="off" value="Use simple HTML, CSS, and JavaScript. Keep it mobile friendly.">
+            </label>
+            <label>
+              Done when
+              <input name="done" autocomplete="off" value="The page opens locally, has a menu section, and the buttons work">
+            </label>
+          </form>
+          <div class="prompt-output" aria-live="polite">
+            <div class="prompt-output-head">
+              <h3>Your builder prompt</h3>
+              <button id="copyPrompt" class="button compact" type="button">Copy</button>
+            </div>
+            <pre id="generatedPrompt"></pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">Project Labs</p>
+          <h2>Ten golden starter builds</h2>
+          <p>Pick a small idea. Ask the AI to make version one. Then improve it with one careful request at a time.</p>
+        </div>
+        <div id="projectGrid" class="project-grid"></div>
+      </section>
+
+      <section id="quiz" class="section quiz-section">
+        <div class="section-heading">
+          <p class="section-kicker">Check Yourself</p>
+          <h2>Builder quiz</h2>
+          <p>Choose the best answer. The score updates as you go.</p>
+        </div>
+        <div id="quizBox" class="quiz-box" aria-live="polite"></div>
+      </section>
+
+      <section id="glossary" class="section">
+        <div class="section-heading">
+          <p class="section-kicker">Glossary</p>
+          <h2>Words builders use</h2>
+        </div>
+        <div id="glossaryGrid" class="glossary-grid"></div>
+      </section>
+
+      <section class="section oath-section" aria-labelledby="oath-title">
+        <div>
+          <p class="section-kicker">The Young Builder's Oath</p>
+          <h2 id="oath-title">I am not just a user. I am a creator.</h2>
+        </div>
+        <p>
+          I will use AI to create, learn, ask questions, improve my ideas, solve problems, help people, and use technology wisely.
+          My imagination is my greatest superpower, and I will build with care.
+        </p>
+      </section>
+
+      <section class="section source-section" aria-labelledby="source-title">
+        <div class="section-heading">
+          <p class="section-kicker">Source Notes</p>
+          <h2 id="source-title">Official setup references</h2>
+          <p>
+            Tool setup changes over time. This app was written from current official documentation checked on June 29, 2026.
+          </p>
+        </div>
+        <div class="source-links">
+          <a href="https://developers.openai.com/codex/cli" rel="noreferrer">OpenAI Codex CLI docs</a>
+          <a href="https://developers.openai.com/codex/quickstart" rel="noreferrer">OpenAI Codex quickstart</a>
+          <a href="https://code.claude.com/docs/en/quickstart" rel="noreferrer">Claude Code quickstart</a>
+          <a href="https://code.claude.com/docs/en/overview" rel="noreferrer">Claude Code overview</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made for curious kids, careful adults, and first-time builders.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
