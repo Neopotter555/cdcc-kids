@@ -1,2 +1,5 @@
 *.zip
 test-results/
+
+# Local Netlify folder
+.netlify
