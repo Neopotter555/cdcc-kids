@@ -2,6 +2,12 @@
 
 An interactive static webapp for teaching kids ages 8-14 how to start using Codex and Claude Code safely.
 
+## Live links
+
+- Live site: https://codex-claude-code-kids-101.netlify.app
+- GitHub repo: https://github.com/Neopotter555/cdcc-kids
+- Netlify admin: https://app.netlify.com/projects/codex-claude-code-kids-101
+
 ## Run locally
 
 Open `index.html` in a browser, or serve the folder with any static file server.
