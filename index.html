@@ -5,48 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="A friendly interactive 101 book that helps kids ages 8-14 learn Codex and Claude Code safely."
+      content="A safe Neopotters-style learning adventure that teaches kids ages 8-14 how to use Codex and Claude Code."
     >
-    <meta name="theme-color" content="#0f766e">
+    <meta name="theme-color" content="#f4efe1">
     <title>Codex & Claude Code for Kids 101</title>
-    <link rel="preload" as="image" href="assets/hero-kids-ai-builders.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <a class="skip-link" href="#chapters">Skip to chapters</a>
+    <a class="skip-link" href="#chapters">Skip to lessons</a>
 
     <header class="site-header" aria-label="Book navigation">
-      <a class="brand" href="#top" aria-label="Codex and Claude Code for Kids home">
-        <span class="brand-mark" aria-hidden="true">CC</span>
-        <span>Kids 101</span>
+      <a class="brand" href="#top" aria-label="Neopotters Kids Zone home">
+        <span class="brand-word">neop<span aria-hidden="true">o</span>tters</span>
       </a>
       <nav class="top-nav" aria-label="Primary">
-        <a href="#chapters">Chapters</a>
-        <a href="#setup">Setup</a>
-        <a href="#prompt-lab">Prompt Lab</a>
-        <a href="#projects">Projects</a>
-        <a href="#quiz">Quiz</a>
+        <a href="#captain-rules">AI for Humanity</a>
+        <a href="#chapters">Kids Zone</a>
+        <a href="#setup">Claude Academy</a>
+        <a href="#prompt-lab">AI Strategies</a>
+        <a href="#projects">Build My App</a>
       </nav>
+      <div class="header-actions">
+        <a class="key-pill" href="#prompt-lab" aria-label="Open prompt lab">Cmd K</a>
+        <a class="signin-link" href="#captain-rules">Sign in</a>
+        <a class="button nav-begin" href="#chapters">Begin</a>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <img
-          class="hero-image"
-          src="assets/hero-kids-ai-builders.png"
-          alt="Kids collaborating around a laptop with friendly abstract AI helpers in a bright learning studio."
-        >
-        <div class="hero-shade" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <p class="eyebrow">Ages 8-14</p>
-          <h1 id="hero-title">Codex & Claude Code for Kids 101</h1>
-          <p class="subtitle">
-            The beginner's guide to building apps, games, websites, and AI projects with calm, safe, grown-up-approved steps.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#chapters">Start reading</a>
-            <a class="button secondary" href="#setup">Set up safely</a>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Ages 8-14 - Safe - Badges to earn</p>
+            <h1 id="hero-title">Let's learn how to build with AI.</h1>
+            <p class="subtitle">
+              A calm 101 adventure for Codex and Claude Code: ask clearly, build tiny projects, review safely, and earn confidence one lesson at a time.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#chapters">Start the adventure</a>
+              <a class="button secondary" href="#prompt-lab">I've been here before</a>
+            </div>
           </div>
+
+          <div class="hero-visual" aria-label="Friendly AI guide and first lesson card">
+            <div class="mascot-wrap" aria-hidden="true">
+              <div class="mascot-antenna"></div>
+              <div class="mascot">
+                <div class="mascot-face">
+                  <span></span>
+                  <span></span>
+                  <i></i>
+                </div>
+                <b></b>
+                <b></b>
+              </div>
+            </div>
+            <div class="floating-lesson">
+              <p>Lesson 1</p>
+              <strong>Meet Codex & Claude</strong>
+              <span>badge earned</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grownup-note">
+          <p><strong>For grown-ups:</strong> Kids learn in a safe space: adult setup, no secret sharing, no public profile needed. <a href="#captain-rules">See how it works.</a></p>
         </div>
       </section>
 
@@ -54,7 +77,7 @@
         <div class="progress-wrap">
           <div>
             <p class="section-kicker">Builder Passport</p>
-            <h2>Your first step into the future</h2>
+            <h2>Your adventure</h2>
           </div>
           <div class="progress-meter" aria-live="polite">
             <span id="progressCount">0 of 6 missions done</span>
@@ -63,16 +86,16 @@
         </div>
       </section>
 
-      <section id="chapters" class="section">
-        <div class="section-heading">
-          <p class="section-kicker">The Book</p>
-          <h2>Read one chapter, build one tiny thing</h2>
+      <section id="chapters" class="section lesson-section">
+        <div class="section-heading centered">
+          <p class="section-kicker">Kids Zone</p>
+          <h2>One idea at a time</h2>
           <p>
-            This 101 guide is written like a practical adventure: learn the idea, try a safe prompt, then improve your project.
+            Short lessons lower cognitive load, quick wins build confidence, and the quiz helps kids remember by doing.
           </p>
         </div>
         <div class="reader-layout">
-          <aside class="chapter-list" aria-label="Chapter list">
+          <aside class="chapter-list" aria-label="Lesson list">
             <div id="chapterButtons"></div>
           </aside>
           <article class="chapter-reader" aria-live="polite">
@@ -84,48 +107,43 @@
       </section>
 
       <section id="captain-rules" class="section split-section">
-        <div>
+        <div class="section-copy">
           <p class="section-kicker">Safety First</p>
-          <h2>You are always the captain</h2>
+          <h2>You are always the captain.</h2>
           <p>
-            Codex and Claude Code can read files, suggest changes, and run commands. That is powerful. The best builders slow down,
-            review what the tool wants to do, and ask an adult before installing software, signing in, using payment accounts, or approving commands.
-          </p>
-          <p>
-            AI can help you move faster, but your judgment is the steering wheel. Keep personal information private, use test projects first,
-            and make backups before changing important work.
+            Codex and Claude Code can read files, suggest changes, and run commands. Young builders learn to pause, review, ask an adult for setup, and keep private information private.
           </p>
         </div>
         <div class="rule-grid" aria-label="Captain rules">
           <div class="rule-item">
-            <span aria-hidden="true">1</span>
+            <span aria-hidden="true">01</span>
             <strong>Start small</strong>
-            <p>Ask for one page, one button, or one game mechanic before asking for a whole app.</p>
+            <p>One page, one button, one game mechanic. Tiny steps make brave builders.</p>
           </div>
           <div class="rule-item">
-            <span aria-hidden="true">2</span>
+            <span aria-hidden="true">02</span>
             <strong>Review first</strong>
-            <p>Read the plan and the changed files before you approve edits or commands.</p>
+            <p>Read the plan and changed files before approving edits or commands.</p>
           </div>
           <div class="rule-item">
-            <span aria-hidden="true">3</span>
+            <span aria-hidden="true">03</span>
             <strong>Keep secrets secret</strong>
-            <p>Never paste passwords, API keys, home addresses, school names, or private family details.</p>
+            <p>No passwords, API keys, home addresses, school names, or private family details.</p>
           </div>
           <div class="rule-item">
-            <span aria-hidden="true">4</span>
+            <span aria-hidden="true">04</span>
             <strong>Test like a builder</strong>
-            <p>Open the project, click around, and ask the AI to fix what you can clearly describe.</p>
+            <p>Open the project, click the important parts, and describe what breaks.</p>
           </div>
         </div>
       </section>
 
       <section id="setup" class="section setup-section">
-        <div class="section-heading">
+        <div class="section-heading centered">
           <p class="section-kicker">Setup Missions</p>
-          <h2>Get Codex and Claude Code ready</h2>
+          <h2>Get ready with a grown-up</h2>
           <p>
-            These steps are for a parent, teacher, or older helper to do with the learner. Use the official docs for the newest details.
+            The first setup is adult-led. The learner's job is to understand the safety choices and ask good questions.
           </p>
         </div>
         <div class="tool-tabs" role="tablist" aria-label="Setup tools">
@@ -136,19 +154,19 @@
       </section>
 
       <section id="missions" class="section">
-        <div class="section-heading">
-          <p class="section-kicker">Missions</p>
-          <h2>Mark each safe step as you finish it</h2>
+        <div class="section-heading centered">
+          <p class="section-kicker">Badges</p>
+          <h2>Earn your builder passport</h2>
         </div>
         <div id="missionGrid" class="mission-grid"></div>
       </section>
 
       <section id="prompt-lab" class="section prompt-section">
-        <div class="section-heading">
+        <div class="section-heading centered">
           <p class="section-kicker">Prompt Lab</p>
-          <h2>Build better instructions</h2>
+          <h2>Goal, context, rules, finish line.</h2>
           <p>
-            A strong prompt has a goal, context, constraints, and a clear finish line. Fill the boxes, then use the generated prompt with Codex or Claude Code.
+            This four-part prompt pattern uses scaffolding: kids get a clear structure first, then slowly learn to create their own instructions.
           </p>
         </div>
         <div class="prompt-lab">
@@ -180,8 +198,32 @@
         </div>
       </section>
 
+      <section class="section method-section">
+        <div class="section-heading centered">
+          <p class="section-kicker">Why it works</p>
+          <h2>Psychology for young builders</h2>
+        </div>
+        <div class="method-grid">
+          <article>
+            <span>Autonomy</span>
+            <h3>Choose a path</h3>
+            <p>Kids pick prompts, projects, and pace. Choice creates ownership.</p>
+          </article>
+          <article>
+            <span>Competence</span>
+            <h3>Win early</h3>
+            <p>Small lessons, badges, and visible progress make hard tools feel learnable.</p>
+          </article>
+          <article>
+            <span>Recall</span>
+            <h3>Answer, then build</h3>
+            <p>Quizzes and project labs turn reading into memory and action.</p>
+          </article>
+        </div>
+      </section>
+
       <section id="projects" class="section">
-        <div class="section-heading">
+        <div class="section-heading centered">
           <p class="section-kicker">Project Labs</p>
           <h2>Ten golden starter builds</h2>
           <p>Pick a small idea. Ask the AI to make version one. Then improve it with one careful request at a time.</p>
@@ -189,17 +231,31 @@
         <div id="projectGrid" class="project-grid"></div>
       </section>
 
+      <section class="section studio-section">
+        <div class="studio-copy">
+          <p class="section-kicker">Build something real</p>
+          <h2>A tiny studio for big imagination.</h2>
+          <p>
+            The best learning happens when a child can point to a real page, game, or app and say: I made this, I tested it, and I know what to improve next.
+          </p>
+        </div>
+        <img
+          src="assets/hero-kids-ai-builders.png"
+          alt="Kids collaborating around a laptop with friendly abstract AI helpers in a bright learning studio."
+        >
+      </section>
+
       <section id="quiz" class="section quiz-section">
-        <div class="section-heading">
-          <p class="section-kicker">Check Yourself</p>
-          <h2>Builder quiz</h2>
-          <p>Choose the best answer. The score updates as you go.</p>
+        <div class="section-heading centered">
+          <p class="section-kicker">Chapter Exam</p>
+          <h2>Check yourself</h2>
+          <p>One question at a time. Think first, then choose.</p>
         </div>
         <div id="quizBox" class="quiz-box" aria-live="polite"></div>
       </section>
 
       <section id="glossary" class="section">
-        <div class="section-heading">
+        <div class="section-heading centered">
           <p class="section-kicker">Glossary</p>
           <h2>Words builders use</h2>
         </div>
@@ -213,12 +269,11 @@
         </div>
         <p>
           I will use AI to create, learn, ask questions, improve my ideas, solve problems, help people, and use technology wisely.
-          My imagination is my greatest superpower, and I will build with care.
         </p>
       </section>
 
       <section class="section source-section" aria-labelledby="source-title">
-        <div class="section-heading">
+        <div class="section-heading centered">
           <p class="section-kicker">Source Notes</p>
           <h2 id="source-title">Official setup references</h2>
           <p>
@@ -235,7 +290,10 @@
     </main>
 
     <footer class="site-footer">
-      <p>Made for curious kids, careful adults, and first-time builders.</p>
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-word">neop<span aria-hidden="true">o</span>tters</span>
+      </a>
+      <p>Think with AI. Build what you imagine.</p>
       <a href="#top">Back to top</a>
     </footer>
 

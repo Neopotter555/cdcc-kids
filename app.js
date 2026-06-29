@@ -300,7 +300,9 @@ function renderChapters() {
   const chapter = chapters[state.chapterIndex];
   chapterNumber.textContent = `Chapter ${state.chapterIndex + 1}`;
   chapterTitle.textContent = chapter.title;
-  chapterBody.innerHTML = chapter.body.map((block) => `<p>${block}</p>`).join("");
+  chapterBody.innerHTML = chapter.body
+    .map((block) => (block.trim().startsWith("<") ? block : `<p>${block}</p>`))
+    .join("");
 }
 
 function renderSetup() {
